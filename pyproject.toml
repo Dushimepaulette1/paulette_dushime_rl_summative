@@ -1,0 +1,17 @@
+[project]
+name = "paulette-dushime-rl-summative"
+version = "0.1.0"
+description = "Reinforcement learning agents for Igisoro, Rwanda's traditional mancala game"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "gymnasium>=1.3.0",
+    "numpy>=2.5.1",
+    "pygame>=2.6.1",
+    "stable-baselines3[extra]>=2.9.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.1.1",
+]
