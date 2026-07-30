@@ -1,0 +1,4 @@
+model,opponent,episodes,win_rate,loss_rate,draw_rate
+dqn_run_8.zip,random,200,0.71,0.29,0.0
+dqn_run_8.zip,greedy,200,0.04,0.96,0.0
+dqn_run_8.zip,defensive,200,0.99,0.01,0.0

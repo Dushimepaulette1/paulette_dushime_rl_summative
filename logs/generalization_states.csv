@@ -1,0 +1,4 @@
+model,shuffle_moves,episodes,win_rate,loss_rate,draw_rate
+dqn_run_8.zip,8,200,0.64,0.36,0.0
+dqn_run_8.zip,4,200,0.64,0.36,0.0
+dqn_run_8.zip,8,200,0.64,0.36,0.0
